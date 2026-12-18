@@ -1,0 +1,8 @@
+# Runtime (pip install -e . is preferred; this file is for quick installs)
+anthropic>=2.22,<3
+mcp>=2.3,<3
+pydantic>=2.7
+python-dotenv>=1.0
+# Dev
+pytest>=8
+pytest-asyncio>=0.23

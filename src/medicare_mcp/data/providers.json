@@ -1,0 +1,15 @@
+{
+  "_note": "SYNTHETIC provider directory for a proof of concept. NPIs and names are fictional.",
+  "providers": [
+    {"npi": "1000000001", "name": "Dr. Maria Alvarez, MD", "specialty": "Primary Care", "zip": "10001", "city": "New York, NY", "accepts_medicare_assignment": true, "accepting_new_patients": true, "networks": ["H1001-001", "H1001-002"], "languages": ["English", "Spanish"]},
+    {"npi": "1000000002", "name": "Dr. Samuel Okafor, MD", "specialty": "Cardiology", "zip": "10002", "city": "New York, NY", "accepts_medicare_assignment": true, "accepting_new_patients": true, "networks": ["H1001-002"], "languages": ["English"]},
+    {"npi": "1000000003", "name": "Hudson Endocrinology Group", "specialty": "Endocrinology", "zip": "10003", "city": "New York, NY", "accepts_medicare_assignment": true, "accepting_new_patients": false, "networks": ["H1001-001", "H1001-002"], "languages": ["English", "Mandarin"]},
+    {"npi": "1000000004", "name": "Dr. Priya Raman, DO", "specialty": "Primary Care", "zip": "60601", "city": "Chicago, IL", "accepts_medicare_assignment": true, "accepting_new_patients": true, "networks": ["H2002-001", "H2002-005", "H1001-002"], "languages": ["English", "Tamil"]},
+    {"npi": "1000000005", "name": "Lakeshore Heart Institute", "specialty": "Cardiology", "zip": "60602", "city": "Chicago, IL", "accepts_medicare_assignment": true, "accepting_new_patients": true, "networks": ["H2002-001", "H2002-005"], "languages": ["English", "Polish"]},
+    {"npi": "1000000006", "name": "Dr. Ethan Brooks, MD", "specialty": "Orthopedics", "zip": "60603", "city": "Chicago, IL", "accepts_medicare_assignment": false, "accepting_new_patients": true, "networks": [], "languages": ["English"]},
+    {"npi": "1000000007", "name": "Dr. Linh Tran, MD", "specialty": "Primary Care", "zip": "94103", "city": "San Francisco, CA", "accepts_medicare_assignment": true, "accepting_new_patients": true, "networks": ["H3003-001", "H3003-002"], "languages": ["English", "Vietnamese"]},
+    {"npi": "1000000008", "name": "Mission Bay Cardiology", "specialty": "Cardiology", "zip": "94107", "city": "San Francisco, CA", "accepts_medicare_assignment": true, "accepting_new_patients": true, "networks": ["H3003-002"], "languages": ["English", "Spanish"]},
+    {"npi": "1000000009", "name": "Dr. Grace Kim, MD", "specialty": "Endocrinology", "zip": "94110", "city": "San Francisco, CA", "accepts_medicare_assignment": true, "accepting_new_patients": true, "networks": ["H3003-001", "H3003-002"], "languages": ["English", "Korean"]},
+    {"npi": "1000000010", "name": "Bay Area Dermatology", "specialty": "Dermatology", "zip": "94103", "city": "San Francisco, CA", "accepts_medicare_assignment": true, "accepting_new_patients": true, "networks": ["H3003-002"], "languages": ["English"]}
+  ]
+}

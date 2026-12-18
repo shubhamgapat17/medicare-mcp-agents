@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "medicare-mcp-agents"
+version = "0.1.0"
+description = "Proof-of-concept multi-agent Medicare assistant: an orchestrator routes to specialist Claude agents that use Medicare tools exposed over the Model Context Protocol (MCP)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+  "anthropic>=2.22,<3",
+  "mcp>=2.3,<3",
+  "pydantic>=2.7",
+  "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+ui = ["gradio>=5"]
+dev = ["pytest>=8", "pytest-asyncio>=0.23", "ruff>=0.6"]
+
+[project.scripts]
+medicare-agents = "medicare_agents.cli:main"
+medicare-mcp-server = "medicare_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/medicare_mcp", "src/medicare_agents"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 140
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["E501"]

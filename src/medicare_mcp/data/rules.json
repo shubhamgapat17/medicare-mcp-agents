@@ -1,0 +1,35 @@
+{
+  "_note": "Program parameters for a proof of concept. Figures are CY2026 values as published by CMS where known, otherwise illustrative. ALWAYS verify against medicare.gov / cms.gov before relying on them.",
+  "plan_year": 2026,
+  "part_a": {"deductible_per_benefit_period": 1736, "premium_full": 565, "premium_reduced_30_39_quarters": 311,
+             "hospital_coinsurance_days_61_90": 434, "lifetime_reserve_per_day": 868, "snf_coinsurance_days_21_100": 217},
+  "part_b": {"standard_premium": 202.90, "deductible": 283, "coinsurance": "20%", "late_penalty_pct_per_12_months": 10},
+  "part_d": {"max_deductible": 615, "out_of_pocket_cap": 2100, "insulin_monthly_cap": 35, "national_base_beneficiary_premium": 38.99, "late_penalty_pct_per_month": 1},
+  "extra_help_illustrative": {"income_limit_individual": 23475, "income_limit_couple": 31725, "resource_limit_individual": 18090, "resource_limit_couple": 36100,
+                              "note": "Illustrative thresholds (~150% FPL). Actual limits change yearly and vary for Alaska/Hawaii."},
+  "enrollment_periods": {
+    "annual_enrollment_period": "October 15 - December 7 (changes effective January 1)",
+    "ma_open_enrollment_period": "January 1 - March 31 (MA enrollees may switch MA plans or return to Original Medicare once)",
+    "general_enrollment_period": "January 1 - March 31 (Part A/B coverage starts the first of the month after you sign up)",
+    "special_enrollment_period_employer": "Any time while covered by a group health plan based on current employment, or within 8 months after that employment/coverage ends (whichever is first)"
+  },
+  "services": {
+    "annual wellness visit": {"part": "B", "covered": true, "cost_original_medicare": "$0 if provider accepts assignment", "frequency": "Once every 12 months", "keywords": ["wellness", "annual visit", "checkup", "physical"]},
+    "colonoscopy": {"part": "B", "covered": true, "cost_original_medicare": "$0 for screening; if a polyp is removed, 15% coinsurance may apply (2026)", "frequency": "Screening every 24 months if high risk, otherwise every 120 months", "keywords": ["colonoscopy", "colon cancer screening"]},
+    "mammogram": {"part": "B", "covered": true, "cost_original_medicare": "$0 for screening; 20% for diagnostic", "frequency": "Screening once every 12 months (age 40+)", "keywords": ["mammogram", "breast cancer screening"]},
+    "flu shot": {"part": "B", "covered": true, "cost_original_medicare": "$0", "frequency": "Once per flu season", "keywords": ["flu", "influenza", "vaccine"]},
+    "mri": {"part": "B", "covered": true, "cost_original_medicare": "20% coinsurance after Part B deductible", "frequency": "When medically necessary", "prior_auth_ma": true, "keywords": ["mri", "ct scan", "imaging", "pet scan"]},
+    "physical therapy": {"part": "B", "covered": true, "cost_original_medicare": "20% coinsurance after Part B deductible", "frequency": "When medically necessary; KX modifier threshold applies to review above a yearly amount", "keywords": ["physical therapy", "pt", "rehab"]},
+    "ambulance": {"part": "B", "covered": true, "cost_original_medicare": "20% coinsurance after Part B deductible", "frequency": "Emergency, or non-emergency when medically necessary with documentation", "keywords": ["ambulance"]},
+    "inpatient hospital stay": {"part": "A", "covered": true, "cost_original_medicare": "Part A deductible ($1,736) per benefit period; $0 days 1-60; $434/day days 61-90", "frequency": "Per benefit period", "keywords": ["hospital", "inpatient", "admission", "surgery"]},
+    "skilled nursing facility": {"part": "A", "covered": true, "cost_original_medicare": "$0 days 1-20; $217/day days 21-100", "frequency": "Requires a qualifying 3-day inpatient stay (Original Medicare)", "keywords": ["skilled nursing", "snf", "rehab facility", "nursing home"]},
+    "home health": {"part": "A/B", "covered": true, "cost_original_medicare": "$0 for home health services; 20% for durable medical equipment", "frequency": "Must be homebound and need intermittent skilled care", "keywords": ["home health", "home care"]},
+    "hospice": {"part": "A", "covered": true, "cost_original_medicare": "$0 for hospice care; up to $5 copay per prescription for symptom control", "frequency": "Terminal illness with life expectancy of 6 months or less", "keywords": ["hospice"]},
+    "durable medical equipment": {"part": "B", "covered": true, "cost_original_medicare": "20% coinsurance after Part B deductible (supplier must accept assignment)", "frequency": "When prescribed for home use", "prior_auth_ma": true, "keywords": ["wheelchair", "walker", "cpap", "oxygen", "dme", "durable medical equipment", "hospital bed"]},
+    "routine dental": {"part": "none", "covered": false, "cost_original_medicare": "Not covered by Original Medicare (limited exceptions tied to covered medical procedures)", "ma_note": "Many Medicare Advantage plans include dental benefits.", "keywords": ["dental", "dentist", "teeth", "cleaning", "dentures"]},
+    "routine vision / eyeglasses": {"part": "none", "covered": false, "cost_original_medicare": "Not covered (except one pair of glasses after cataract surgery)", "ma_note": "Many Medicare Advantage plans include vision benefits.", "keywords": ["eyeglasses", "glasses", "contacts", "eye exam", "vision"]},
+    "hearing aids": {"part": "none", "covered": false, "cost_original_medicare": "Not covered; diagnostic hearing exams are covered under Part B", "ma_note": "Many Medicare Advantage plans include hearing aid allowances.", "keywords": ["hearing aid", "hearing"]},
+    "long-term custodial care": {"part": "none", "covered": false, "cost_original_medicare": "Not covered when custodial care is the only care needed", "ma_note": "Consider Medicaid or long-term care insurance.", "keywords": ["custodial", "long-term care", "assisted living"]},
+    "telehealth": {"part": "B", "covered": true, "cost_original_medicare": "20% coinsurance after Part B deductible", "frequency": "Behavioral health via telehealth from home is permanent; other flexibilities depend on current law", "keywords": ["telehealth", "virtual visit", "video visit"]}
+  }
+}

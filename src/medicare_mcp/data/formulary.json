@@ -1,0 +1,41 @@
+{
+  "_note": "SYNTHETIC formulary for a proof of concept. Tiers and restrictions are fictional. PA = prior authorization, ST = step therapy, QL = quantity limit.",
+  "drugs": {
+    "metformin":        {"generic": "metformin", "brand_names": ["Glucophage"], "class": "Biguanide (diabetes)", "est_monthly_retail": 12,
+                         "plans": {"H1001-001": {"tier": 1}, "H1001-002": {"tier": 1}, "H2002-005": {"tier": 1}, "H3003-001": {"tier": 1}, "H3003-002": {"tier": 1}, "S5001-001": {"tier": 1}, "S5001-002": {"tier": 1}}},
+    "atorvastatin":     {"generic": "atorvastatin", "brand_names": ["Lipitor"], "class": "Statin (cholesterol)", "est_monthly_retail": 15,
+                         "plans": {"H1001-001": {"tier": 1}, "H1001-002": {"tier": 1}, "H2002-005": {"tier": 1}, "H3003-001": {"tier": 1}, "H3003-002": {"tier": 2}, "S5001-001": {"tier": 1}, "S5001-002": {"tier": 1}}},
+    "lisinopril":       {"generic": "lisinopril", "brand_names": ["Zestril", "Prinivil"], "class": "ACE inhibitor (blood pressure)", "est_monthly_retail": 10,
+                         "plans": {"H1001-001": {"tier": 1}, "H1001-002": {"tier": 1}, "H2002-005": {"tier": 1}, "H3003-001": {"tier": 1}, "H3003-002": {"tier": 1}, "S5001-001": {"tier": 1}, "S5001-002": {"tier": 1}}},
+    "levothyroxine":    {"generic": "levothyroxine", "brand_names": ["Synthroid"], "class": "Thyroid hormone", "est_monthly_retail": 14,
+                         "plans": {"H1001-001": {"tier": 1}, "H1001-002": {"tier": 2}, "H2002-005": {"tier": 1}, "H3003-001": {"tier": 1}, "H3003-002": {"tier": 1}, "S5001-001": {"tier": 2}, "S5001-002": {"tier": 1}}},
+    "apixaban":         {"generic": "apixaban", "brand_names": ["Eliquis"], "class": "Anticoagulant", "est_monthly_retail": 560,
+                         "plans": {"H1001-001": {"tier": 3}, "H1001-002": {"tier": 3}, "H2002-005": {"tier": 3}, "H3003-001": {"tier": 3}, "H3003-002": {"tier": 3}, "S5001-001": {"tier": 3}, "S5001-002": {"tier": 3}}},
+    "empagliflozin":    {"generic": "empagliflozin", "brand_names": ["Jardiance"], "class": "SGLT2 inhibitor (diabetes/heart)", "est_monthly_retail": 590,
+                         "plans": {"H1001-001": {"tier": 3}, "H1001-002": {"tier": 3, "ST": true}, "H2002-005": {"tier": 3}, "H3003-001": {"tier": 3}, "H3003-002": {"tier": 4}, "S5001-001": {"tier": 3, "ST": true}, "S5001-002": {"tier": 3}}},
+    "semaglutide":      {"generic": "semaglutide", "brand_names": ["Ozempic"], "class": "GLP-1 agonist (diabetes)", "est_monthly_retail": 970,
+                         "plans": {"H1001-001": {"tier": 3, "PA": true, "QL": "4 pens / 28 days"}, "H1001-002": {"tier": 3, "PA": true}, "H2002-005": {"tier": 3, "PA": true}, "H3003-001": {"tier": 3, "PA": true}, "H3003-002": {"tier": 3, "PA": true}, "S5001-001": {"tier": 4, "PA": true}, "S5001-002": {"tier": 3, "PA": true}},
+                         "coverage_note": "Covered for type 2 diabetes. Part D generally excludes drugs used solely for weight loss."},
+    "insulin glargine": {"generic": "insulin glargine", "brand_names": ["Lantus", "Basaglar"], "class": "Long-acting insulin", "est_monthly_retail": 300, "insulin": true,
+                         "plans": {"H1001-001": {"tier": 3}, "H1001-002": {"tier": 3}, "H2002-005": {"tier": 3}, "H3003-001": {"tier": 3}, "H3003-002": {"tier": 3}, "S5001-001": {"tier": 3}, "S5001-002": {"tier": 3}},
+                         "coverage_note": "Covered insulins cost no more than $35 for a month's supply under Part D, and the deductible does not apply."},
+    "sacubitril/valsartan": {"generic": "sacubitril/valsartan", "brand_names": ["Entresto"], "class": "Heart failure", "est_monthly_retail": 650,
+                         "plans": {"H1001-001": {"tier": 3}, "H1001-002": {"tier": 3}, "H2002-005": {"tier": 3}, "H3003-001": {"tier": 3, "QL": "60 tabs / 30 days"}, "H3003-002": {"tier": 3}, "S5001-001": {"tier": 4}, "S5001-002": {"tier": 3}}},
+    "adalimumab":       {"generic": "adalimumab", "brand_names": ["Humira"], "class": "Biologic (TNF blocker)", "est_monthly_retail": 6900,
+                         "plans": {"H1001-001": {"tier": 5, "PA": true}, "H1001-002": {"tier": 5, "PA": true}, "H2002-005": {"tier": 5, "PA": true}, "H3003-001": {"tier": 5, "PA": true}, "H3003-002": {"tier": 5, "PA": true}, "S5001-001": {"tier": 5, "PA": true, "ST": true}, "S5001-002": {"tier": 5, "PA": true}},
+                         "alternatives": ["adalimumab-adaz"]},
+    "adalimumab-adaz":  {"generic": "adalimumab-adaz", "brand_names": ["Hyrimoz"], "class": "Biologic (TNF blocker, biosimilar)", "est_monthly_retail": 1300,
+                         "plans": {"H1001-001": {"tier": 4, "PA": true}, "H1001-002": {"tier": 5, "PA": true}, "H2002-005": {"tier": 4, "PA": true}, "H3003-001": {"tier": 4, "PA": true}, "H3003-002": {"tier": 5, "PA": true}, "S5001-001": {"tier": 5, "PA": true}, "S5001-002": {"tier": 4, "PA": true}}},
+    "rosuvastatin":     {"generic": "rosuvastatin", "brand_names": ["Crestor"], "class": "Statin (cholesterol)", "est_monthly_retail": 18,
+                         "plans": {"H1001-001": {"tier": 2}, "H1001-002": {"tier": 2}, "H2002-005": {"tier": 1}, "H3003-001": {"tier": 1}, "S5001-002": {"tier": 2}}}
+  },
+  "therapeutic_alternatives": {
+    "empagliflozin": ["dapagliflozin", "metformin"],
+    "semaglutide": ["dulaglutide", "empagliflozin"],
+    "adalimumab": ["adalimumab-adaz"],
+    "atorvastatin": ["rosuvastatin"],
+    "rosuvastatin": ["atorvastatin"],
+    "apixaban": ["warfarin"],
+    "sacubitril/valsartan": ["lisinopril"]
+  }
+}

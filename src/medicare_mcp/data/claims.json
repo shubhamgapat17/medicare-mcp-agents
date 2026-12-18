@@ -1,0 +1,22 @@
+{
+  "_note": "SYNTHETIC beneficiaries and claims for a proof of concept. No real person or PHI.",
+  "beneficiaries": {
+    "B-1001": {"name": "Test Beneficiary One", "zip": "10001", "coverage": "Medicare Advantage", "plan_id": "H1001-001", "part_a_effective": "2023-04-01", "part_b_effective": "2023-04-01"},
+    "B-1002": {"name": "Test Beneficiary Two", "zip": "60601", "coverage": "Original Medicare + PDP", "plan_id": "S5001-001", "part_a_effective": "2021-07-01", "part_b_effective": "2021-07-01"},
+    "B-1003": {"name": "Test Beneficiary Three", "zip": "94103", "coverage": "Medicare Advantage", "plan_id": "H3003-001", "part_a_effective": "2025-01-01", "part_b_effective": "2025-01-01"}
+  },
+  "claims": [
+    {"claim_id": "CLM-24001", "beneficiary_id": "B-1001", "date_of_service": "2026-09-12", "provider": "Dr. Maria Alvarez, MD", "service": "Annual Wellness Visit", "billed": 210.00, "allowed": 175.00, "plan_paid": 175.00, "member_responsibility": 0.00, "status": "PAID", "paid_date": "2026-09-30"},
+    {"claim_id": "CLM-24002", "beneficiary_id": "B-1001", "date_of_service": "2026-10-03", "provider": "Hudson Endocrinology Group", "service": "Specialist office visit", "billed": 320.00, "allowed": 0.00, "plan_paid": 0.00, "member_responsibility": 0.00, "status": "DENIED",
+     "denial_code": "CO-197", "denial_reason": "Precertification/authorization/notification/pre-treatment absent (no PCP referral on file for HMO).",
+     "next_steps": ["Ask the PCP to submit a retroactive referral if the plan allows it", "File a reconsideration (appeal) within 65 days of the denial notice", "Call the plan's member services number on the ID card"]},
+    {"claim_id": "CLM-24003", "beneficiary_id": "B-1002", "date_of_service": "2026-11-18", "provider": "Lakeshore Heart Institute", "service": "Echocardiogram", "billed": 1450.00, "allowed": 520.00, "plan_paid": 0.00, "member_responsibility": 0.00, "status": "PENDING", "received_date": "2026-11-25",
+     "pending_reason": "Under medical review; Original Medicare MAC processing. Typical processing time is up to 30 days."},
+    {"claim_id": "CLM-24004", "beneficiary_id": "B-1002", "date_of_service": "2026-08-07", "provider": "Dr. Ethan Brooks, MD", "service": "Knee X-ray and orthopedic consult", "billed": 680.00, "allowed": 260.00, "plan_paid": 208.00, "member_responsibility": 52.00, "status": "PAID", "paid_date": "2026-09-02",
+     "note": "Provider does not accept assignment; beneficiary may be billed up to the limiting charge (115% of the non-participating fee schedule amount)."},
+    {"claim_id": "CLM-24005", "beneficiary_id": "B-1003", "date_of_service": "2026-12-01", "provider": "Dr. Grace Kim, MD", "service": "Endocrinology follow-up", "billed": 290.00, "allowed": 160.00, "plan_paid": 140.00, "member_responsibility": 20.00, "status": "PAID", "paid_date": "2026-12-10"},
+    {"claim_id": "CLM-24006", "beneficiary_id": "B-1003", "date_of_service": "2026-12-05", "provider": "Pacific Bay Pharmacy", "service": "semaglutide (Ozempic) 1 pen pack", "billed": 970.00, "allowed": 0.00, "plan_paid": 0.00, "member_responsibility": 0.00, "status": "DENIED",
+     "denial_code": "PA-REQ", "denial_reason": "Prior authorization required and not on file.",
+     "next_steps": ["Prescriber submits a coverage determination (prior authorization) request", "Standard decision within 72 hours; expedited within 24 hours", "If denied, request a redetermination (appeal) within 65 days"]}
+  ]
+}
